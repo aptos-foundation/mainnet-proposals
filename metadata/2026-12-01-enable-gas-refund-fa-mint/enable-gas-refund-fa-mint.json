@@ -1,6 +1,6 @@
 {
   "title": "Enable GAS_REFUND_FA_MINT",
-  "description": "Create and store the APT fungible asset MintRef, then enable GAS_REFUND_FA_MINT so gas refunds are minted directly as APT fungible assets. Requires the v1.49.0 framework release.",
+  "description": "Create and store the APT fungible asset MintRef, then enable GAS_REFUND_FA_MINT so gas refunds are minted directly as APT fungible assets.",
   "source_code_url": "https://github.com/aptos-foundation/mainnet-proposals/tree/main/sources/2026-12-01-enable-gas-refund-fa-mint",
   "discussion_url": "https://github.com/aptos-labs/aptos-core/pull/20132"
 }
