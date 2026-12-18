@@ -1,0 +1,6 @@
+{
+  "title": "Enable SLH-DSA-SHA2-128s Signatures (AIP-137)",
+  "description": "This enables feature flag slh_dsa_sha2_128s_signature (107), which activates AIP-137: post-quantum Aptos accounts authenticated via SLH-DSA-SHA2-128s signatures.",
+  "source_code_url": "https://github.com/aptos-foundation/mainnet-proposals/tree/main/sources/2026-12-16-enable-slh-dsa-sha2-128s",
+  "discussion_url": "https://github.com/aptos-foundation/AIPs/discussions/640"
+}
